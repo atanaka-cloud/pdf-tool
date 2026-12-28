@@ -1,5 +1,5 @@
 // アプリ本体を端末に置き、電波がなくても開けるようにする。版(VERSION)は build.mjs が入れる
-const CACHE = 'pdftool-app-355ea7b325df', PAGE = '67db8e12553f3558bf98238c2ef36411be2f5fcec07505bfea5c7a0bd06f7397', FILES = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'pdftool-app-49cb6e249655', PAGE = '5e23534fb9e5f24709f1d6e78c52fe2365603671a438456b97151e11f41ff789', FILES = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 // 本体は、この sw.js と組になった中身かを確かめてから入れ替える(古い写しや壊れたものなら、今の版のまま次の機会にやり直す)
 async function install() {
   const r = await fetch('./?v=' + PAGE.slice(0, 12), { cache: 'reload' }), body = await r.arrayBuffer();
